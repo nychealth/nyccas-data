@@ -1,5 +1,4 @@
 SiteName,Operator,starttime,timeofday,Value
-BQE,nyccas,2026-12-16 00:00:00.000,12:00 AM,5.07
 BQE,nyccas,2026-12-16 01:00:00.000,01:00 AM,5.43
 BQE,nyccas,2026-12-16 02:00:00.000,02:00 AM,5.47
 BQE,nyccas,2026-12-16 03:00:00.000,03:00 AM,4.57
@@ -179,7 +178,7 @@ BQE,nyccas,2026-12-24 00:00:00.000,12:00 AM,5.22
 BQE,nyccas,2026-12-24 01:00:00.000,01:00 AM,5.18
 BQE,nyccas,2026-12-24 02:00:00.000,02:00 AM,5.26
 BQE,nyccas,2026-12-24 03:00:00.000,03:00 AM,5.16
-Broadway_35th_St,nyccas,2026-12-16 00:00:00.000,12:00 AM,3.62
+BQE,nyccas,2026-12-24 04:00:00.000,04:00 AM,5.29
 Broadway_35th_St,nyccas,2026-12-16 01:00:00.000,01:00 AM,4.07
 Broadway_35th_St,nyccas,2026-12-16 02:00:00.000,02:00 AM,5.5
 Broadway_35th_St,nyccas,2026-12-16 03:00:00.000,03:00 AM,4.47
@@ -375,7 +374,7 @@ Broadway_35th_St,nyccas,2026-12-24 00:00:00.000,12:00 AM,5.98
 Broadway_35th_St,nyccas,2026-12-24 01:00:00.000,01:00 AM,5.54
 Broadway_35th_St,nyccas,2026-12-24 02:00:00.000,02:00 AM,4.85
 Broadway_35th_St,nyccas,2026-12-24 03:00:00.000,03:00 AM,6.09
-Cross_Bronx_Expy,nyccas,2026-12-16 00:00:00.000,12:00 AM,5.52
+Broadway_35th_St,nyccas,2026-12-24 04:00:00.000,04:00 AM,6.73
 Cross_Bronx_Expy,nyccas,2026-12-16 01:00:00.000,01:00 AM,5.67
 Cross_Bronx_Expy,nyccas,2026-12-16 02:00:00.000,02:00 AM,5.21
 Cross_Bronx_Expy,nyccas,2026-12-16 03:00:00.000,03:00 AM,3.52
@@ -571,7 +570,7 @@ Cross_Bronx_Expy,nyccas,2026-12-24 00:00:00.000,12:00 AM,5.32
 Cross_Bronx_Expy,nyccas,2026-12-24 01:00:00.000,01:00 AM,5.38
 Cross_Bronx_Expy,nyccas,2026-12-24 02:00:00.000,02:00 AM,5.83
 Cross_Bronx_Expy,nyccas,2026-12-24 03:00:00.000,03:00 AM,5.66
-DEC_Avg,DEC,2026-12-16 00:00:00.000,12:00 AM,4.83
+Cross_Bronx_Expy,nyccas,2026-12-24 04:00:00.000,04:00 AM,5.51
 DEC_Avg,DEC,2026-12-16 01:00:00.000,01:00 AM,5.34
 DEC_Avg,DEC,2026-12-16 02:00:00.000,02:00 AM,4.28
 DEC_Avg,DEC,2026-12-16 03:00:00.000,03:00 AM,3.52
@@ -765,8 +764,8 @@ DEC_Avg,DEC,2026-12-23 22:00:00.000,10:00 PM,8.91
 DEC_Avg,DEC,2026-12-23 23:00:00.000,11:00 PM,9.43
 DEC_Avg,DEC,2026-12-24 00:00:00.000,12:00 AM,9.74
 DEC_Avg,DEC,2026-12-24 01:00:00.000,01:00 AM,10.18
-DEC_Avg,DEC,2026-12-24 02:00:00.000,02:00 AM,10.89
-FDR,nyccas,2026-12-16 00:00:00.000,12:00 AM,4.73
+DEC_Avg,DEC,2026-12-24 02:00:00.000,02:00 AM,11.3
+DEC_Avg,DEC,2026-12-24 03:00:00.000,03:00 AM,10.16
 FDR,nyccas,2026-12-16 01:00:00.000,01:00 AM,4.69
 FDR,nyccas,2026-12-16 02:00:00.000,02:00 AM,4.72
 FDR,nyccas,2026-12-16 03:00:00.000,03:00 AM,4.18
@@ -962,7 +961,7 @@ FDR,nyccas,2026-12-24 00:00:00.000,12:00 AM,6.24
 FDR,nyccas,2026-12-24 01:00:00.000,01:00 AM,6.58
 FDR,nyccas,2026-12-24 02:00:00.000,02:00 AM,6.87
 FDR,nyccas,2026-12-24 03:00:00.000,03:00 AM,7.43
-Hamilton_Bridge,nyccas,2026-12-16 00:00:00.000,12:00 AM,5.09
+FDR,nyccas,2026-12-24 04:00:00.000,04:00 AM,8.04
 Hamilton_Bridge,nyccas,2026-12-16 01:00:00.000,01:00 AM,4.62
 Hamilton_Bridge,nyccas,2026-12-16 02:00:00.000,02:00 AM,4.8
 Hamilton_Bridge,nyccas,2026-12-16 03:00:00.000,03:00 AM,3.48
@@ -1108,7 +1107,7 @@ Hamilton_Bridge,nyccas,2026-12-24 00:00:00.000,12:00 AM,6.49
 Hamilton_Bridge,nyccas,2026-12-24 01:00:00.000,01:00 AM,6.85
 Hamilton_Bridge,nyccas,2026-12-24 02:00:00.000,02:00 AM,6.94
 Hamilton_Bridge,nyccas,2026-12-24 03:00:00.000,03:00 AM,5.37
-Hunts_Point,nyccas,2026-12-16 00:00:00.000,12:00 AM,4.37
+Hamilton_Bridge,nyccas,2026-12-24 04:00:00.000,04:00 AM,5.87
 Hunts_Point,nyccas,2026-12-16 01:00:00.000,01:00 AM,4.89
 Hunts_Point,nyccas,2026-12-16 02:00:00.000,02:00 AM,4.49
 Hunts_Point,nyccas,2026-12-16 03:00:00.000,03:00 AM,3.46
@@ -1304,7 +1303,7 @@ Hunts_Point,nyccas,2026-12-24 00:00:00.000,12:00 AM,4.81
 Hunts_Point,nyccas,2026-12-24 01:00:00.000,01:00 AM,4.78
 Hunts_Point,nyccas,2026-12-24 02:00:00.000,02:00 AM,4.85
 Hunts_Point,nyccas,2026-12-24 03:00:00.000,03:00 AM,5.97
-Manhattan_Bridge,nyccas,2026-12-16 00:00:00.000,12:00 AM,4.69
+Hunts_Point,nyccas,2026-12-24 04:00:00.000,04:00 AM,6.72
 Manhattan_Bridge,nyccas,2026-12-16 01:00:00.000,01:00 AM,5.34
 Manhattan_Bridge,nyccas,2026-12-16 02:00:00.000,02:00 AM,5.86
 Manhattan_Bridge,nyccas,2026-12-16 03:00:00.000,03:00 AM,5.1
@@ -1500,7 +1499,7 @@ Manhattan_Bridge,nyccas,2026-12-24 00:00:00.000,12:00 AM,6.59
 Manhattan_Bridge,nyccas,2026-12-24 01:00:00.000,01:00 AM,6.42
 Manhattan_Bridge,nyccas,2026-12-24 02:00:00.000,02:00 AM,6.66
 Manhattan_Bridge,nyccas,2026-12-24 03:00:00.000,03:00 AM,6.61
-Midtown_DOT,nyccas,2026-12-16 00:00:00.000,12:00 AM,8.09
+Manhattan_Bridge,nyccas,2026-12-24 04:00:00.000,04:00 AM,6.96
 Midtown_DOT,nyccas,2026-12-16 01:00:00.000,01:00 AM,6.46
 Midtown_DOT,nyccas,2026-12-16 02:00:00.000,02:00 AM,8.57
 Midtown_DOT,nyccas,2026-12-16 03:00:00.000,03:00 AM,6.77
@@ -1696,7 +1695,7 @@ Midtown_DOT,nyccas,2026-12-24 00:00:00.000,12:00 AM,9.96
 Midtown_DOT,nyccas,2026-12-24 01:00:00.000,01:00 AM,10.96
 Midtown_DOT,nyccas,2026-12-24 02:00:00.000,02:00 AM,12.86
 Midtown_DOT,nyccas,2026-12-24 03:00:00.000,03:00 AM,13.19
-Mott_Haven,nyccas,2026-12-16 00:00:00.000,12:00 AM,5.36
+Midtown_DOT,nyccas,2026-12-24 04:00:00.000,04:00 AM,13.94
 Mott_Haven,nyccas,2026-12-16 01:00:00.000,01:00 AM,6.59
 Mott_Haven,nyccas,2026-12-16 02:00:00.000,02:00 AM,6.49
 Mott_Haven,nyccas,2026-12-16 03:00:00.000,03:00 AM,4.44
@@ -1892,7 +1891,7 @@ Mott_Haven,nyccas,2026-12-24 00:00:00.000,12:00 AM,7.84
 Mott_Haven,nyccas,2026-12-24 01:00:00.000,01:00 AM,9.54
 Mott_Haven,nyccas,2026-12-24 02:00:00.000,02:00 AM,12.36
 Mott_Haven,nyccas,2026-12-24 03:00:00.000,03:00 AM,14.01
-Queens_College,nyccas,2026-12-16 00:00:00.000,12:00 AM,4.05
+Mott_Haven,nyccas,2026-12-24 04:00:00.000,04:00 AM,16.17
 Queens_College,nyccas,2026-12-16 01:00:00.000,01:00 AM,4.21
 Queens_College,nyccas,2026-12-16 02:00:00.000,02:00 AM,3.32
 Queens_College,nyccas,2026-12-16 03:00:00.000,03:00 AM,2.62
@@ -2041,7 +2040,7 @@ Queens_College,nyccas,2026-12-24 00:00:00.000,12:00 AM,5.56
 Queens_College,nyccas,2026-12-24 01:00:00.000,01:00 AM,5.59
 Queens_College,nyccas,2026-12-24 02:00:00.000,02:00 AM,5.72
 Queens_College,nyccas,2026-12-24 03:00:00.000,03:00 AM,6.27
-Queensboro_Bridge,nyccas,2026-12-16 00:00:00.000,12:00 AM,4.24
+Queens_College,nyccas,2026-12-24 04:00:00.000,04:00 AM,6.82
 Queensboro_Bridge,nyccas,2026-12-16 01:00:00.000,01:00 AM,4.13
 Queensboro_Bridge,nyccas,2026-12-16 02:00:00.000,02:00 AM,5.07
 Queensboro_Bridge,nyccas,2026-12-16 03:00:00.000,03:00 AM,3.91
@@ -2237,7 +2236,7 @@ Queensboro_Bridge,nyccas,2026-12-24 00:00:00.000,12:00 AM,6.09
 Queensboro_Bridge,nyccas,2026-12-24 01:00:00.000,01:00 AM,6.3
 Queensboro_Bridge,nyccas,2026-12-24 02:00:00.000,02:00 AM,6.24
 Queensboro_Bridge,nyccas,2026-12-24 03:00:00.000,03:00 AM,6.83
-SI_Expwy,nyccas,2026-12-16 00:00:00.000,12:00 AM,4.61
+Queensboro_Bridge,nyccas,2026-12-24 04:00:00.000,04:00 AM,7.65
 SI_Expwy,nyccas,2026-12-16 01:00:00.000,01:00 AM,4.66
 SI_Expwy,nyccas,2026-12-16 02:00:00.000,02:00 AM,5.46
 SI_Expwy,nyccas,2026-12-16 03:00:00.000,03:00 AM,6.2
@@ -2374,7 +2373,7 @@ SI_Expwy,nyccas,2026-12-24 00:00:00.000,12:00 AM,6.49
 SI_Expwy,nyccas,2026-12-24 01:00:00.000,01:00 AM,6.73
 SI_Expwy,nyccas,2026-12-24 02:00:00.000,02:00 AM,7.2
 SI_Expwy,nyccas,2026-12-24 03:00:00.000,03:00 AM,6.6
-Van_Wyck,nyccas,2026-12-16 00:00:00.000,12:00 AM,5.83
+SI_Expwy,nyccas,2026-12-24 04:00:00.000,04:00 AM,7.29
 Van_Wyck,nyccas,2026-12-16 01:00:00.000,01:00 AM,6.91
 Van_Wyck,nyccas,2026-12-16 02:00:00.000,02:00 AM,4.2
 Van_Wyck,nyccas,2026-12-16 03:00:00.000,03:00 AM,3.62
@@ -2545,7 +2544,7 @@ Van_Wyck,nyccas,2026-12-24 00:00:00.000,12:00 AM,5.78
 Van_Wyck,nyccas,2026-12-24 01:00:00.000,01:00 AM,5.94
 Van_Wyck,nyccas,2026-12-24 02:00:00.000,02:00 AM,6.38
 Van_Wyck,nyccas,2026-12-24 03:00:00.000,03:00 AM,5.85
-Williamsburg_Bridge,nyccas,2026-12-16 00:00:00.000,12:00 AM,4.59
+Van_Wyck,nyccas,2026-12-24 04:00:00.000,04:00 AM,5.8
 Williamsburg_Bridge,nyccas,2026-12-16 01:00:00.000,01:00 AM,4.27
 Williamsburg_Bridge,nyccas,2026-12-16 02:00:00.000,02:00 AM,4.77
 Williamsburg_Bridge,nyccas,2026-12-16 03:00:00.000,03:00 AM,4.63
@@ -2691,3 +2690,4 @@ Williamsburg_Bridge,nyccas,2026-12-24 00:00:00.000,12:00 AM,6.96
 Williamsburg_Bridge,nyccas,2026-12-24 01:00:00.000,01:00 AM,6.99
 Williamsburg_Bridge,nyccas,2026-12-24 02:00:00.000,02:00 AM,7.44
 Williamsburg_Bridge,nyccas,2026-12-24 03:00:00.000,03:00 AM,7.51
+Williamsburg_Bridge,nyccas,2026-12-24 04:00:00.000,04:00 AM,8.0
